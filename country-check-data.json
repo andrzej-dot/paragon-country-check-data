@@ -2,7 +2,7 @@
  "meta": {
   "schema_version": 1,
   "description": "Master data for Country Check (paragonphilanthropy.com/country-indicators/). Edit only through an approved pull request.",
-  "updated": "2026-12-01",
+  "updated": "2026-12-03",
   "as_of": {
    "cpi": "World Bank release of 25 September 2026 (2025 data)",
    "fatf": "FATF Plenary, 28 to 30 October 2026",
@@ -221,7 +221,8 @@
    "ftog": [
     "ISIS",
     "ISIS-Bangladesh",
-    "Harakat ul-Jihad-i-Islami/Bangladesh (HUJI-B)"
+    "Harakat ul-Jihad-i-Islami/Bangladesh (HUJI-B)",
+    "al-Qa'ida in the Indian Subcontinent (AQIS)"
    ],
    "cpi": 28,
    "prev": 26,

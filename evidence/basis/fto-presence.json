@@ -88,6 +88,14 @@
   "note": "Profile Location line names Bangladesh (several dozen members; no 2024 attacks claimed)."
  },
  {
+  "country": "Bangladesh",
+  "group": "al-Qa'ida in the Indian Subcontinent (AQIS)",
+  "basis": "OPS",
+  "url": "https://www.state.gov/wp-content/uploads/2026/06/Country-Reports-on-Terrorism-2024-v6.pdf",
+  "quote": "Location/Area of Operations: Afghanistan, Bangladesh, India, and Pakistan.",
+  "note": "Profile Location line names Bangladesh, the same basis as the India and Pakistan AQIS rows and the Bangladesh HUJI-B and ISIS-Bangladesh rows (standing decision 12). Found by the monthly sample rebuild, 3 Dec 2026."
+ },
+ {
   "country": "Benin",
   "group": "ISIS in the Greater Sahara (ISIS-GS)",
   "basis": "OPS",

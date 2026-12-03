@@ -1,0 +1,24 @@
+[
+ {
+  "path": "countries.Bangladesh.ftog",
+  "new": [
+   "ISIS",
+   "ISIS-Bangladesh",
+   "Harakat ul-Jihad-i-Islami/Bangladesh (HUJI-B)",
+   "al-Qa'ida in the Indian Subcontinent (AQIS)"
+  ],
+  "url": "https://www.state.gov/wp-content/uploads/2026/06/Country-Reports-on-Terrorism-2024-v6.pdf",
+  "quote": "Location/Area of Operations: Afghanistan, Bangladesh, India, and Pakistan."
+ },
+ {
+  "path": "countries.Bangladesh.ftog",
+  "new": [
+   "ISIS",
+   "ISIS-Bangladesh",
+   "Harakat ul-Jihad-i-Islami/Bangladesh (HUJI-B)",
+   "al-Qa'ida in the Indian Subcontinent (AQIS)"
+  ],
+  "url": "https://www.state.gov/reports/country-reports-on-terrorism-2024/",
+  "quote": "Established in 2014, AQIS focuses on terrorist activity in Afghanistan, Bangladesh, India, and Pakistan and maintains longstanding ties with the Taliban."
+ }
+]
